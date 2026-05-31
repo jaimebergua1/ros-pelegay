@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(firecrawl --status)",
+      "Bash(firecrawl setup *)"
+    ]
+  }
+}
